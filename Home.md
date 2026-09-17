@@ -15,10 +15,9 @@ Source: <https://github.com/TehPeGaSuS/sake>
 - **[[Installation]]** — build, install, quickstart, systemd
 - **[[Differences from soju]]** — what sake adds on top of upstream soju
 - **[[Web Admin Panel]]** — the `/admin/` self-service panel
-- **[[Command Line Reference]]** — `sake` binary flags
-- **[[Configuration]]** — the sake config file, all directives
-- **[[IRC Service]]** — `BouncerServ` commands (network/channel/certfp/sasl/user management)
-- **[[sakectl]]** — the `sakectl` remote-control tool
+- **[[sake]]** — full `sake(1)` reference: CLI flags, config file directives,
+  and `BouncerServ` IRC-service commands (network/channel/certfp/sasl/user)
+- **[[sakectl]]** — `sakectl(1)`, the remote-control tool
 
 ## Quickstart
 

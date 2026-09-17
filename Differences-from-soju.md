@@ -8,7 +8,7 @@ sake adds:
   default bind address for a user's upstream connections
   (`user create/update -source-ip <ip>`), overridable per network
   (`network create/update -source-ip <ip>`). Admin-only, to prevent IP abuse
-  on shared/hosted instances. See [[IRC Service]].
+  on shared/hosted instances. See [[sake]].
 - **`certfp import [-network name | -default] <path-or-https-url>`** — bring
   your own client certificate (PEM, concatenated cert+key, the same one-file
   format as ZNC's `user.pem`, e.g. produced by
@@ -29,9 +29,8 @@ sake adds:
 - **Self-service web admin panel** (see [[Web Admin Panel]]), in the spirit
   of ZNC's webadmin module — a web UI for account/network/channel management
   that soju itself only exposes through the `BouncerServ` IRC service (see
-  [[IRC Service]]), including channel detach/reattach/relay behavior and
+  [[sake]]), including channel detach/reattach/relay behavior and
   per-network connect commands, which soju already supported via
   `BouncerServ` but had no graphical equivalent for.
 
-For the full command reference (including all of the above), see
-[[IRC Service]] and [[Command Line Reference]].
+For the full command reference (including all of the above), see [[sake]].

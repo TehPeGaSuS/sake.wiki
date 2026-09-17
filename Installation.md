@@ -41,7 +41,7 @@ listen http+insecure://localhost:8080
   at `/admin/`. Only bind this to `localhost` unless you're terminating TLS
   in front of it.
 
-See [[Configuration]] for the full list of directives.
+See [[sake]] for the full list of directives.
 
 ## Creating your first user
 
@@ -72,5 +72,5 @@ To connect to the bouncer, use the bouncer username and password.
 - Part a channel with the reason `detach` to detach it (stay joined, hidden)
   instead of actually leaving.
 
-See [[IRC Service]] (`/msg BouncerServ help`) or the [[Web Admin Panel]] for
+See [[sake]] (`/msg BouncerServ help`) or the [[Web Admin Panel]] for
 network/channel management.

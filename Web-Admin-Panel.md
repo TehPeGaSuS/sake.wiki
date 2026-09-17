@@ -2,7 +2,7 @@
 
 sake ships a self-service web admin panel, mounted at `/admin/` on any
 `http://`/`https://` listener already configured via `listen` (see
-[[Configuration]]). Every user can manage their own account and networks;
+[[sake]]). Every user can manage their own account and networks;
 users with the `Admin` flag can additionally manage any other user's account
 and networks.
 
@@ -31,7 +31,7 @@ existing user's credentials (create one with `sakectl user create` first, see
 - `/admin/users` — **admin-only**: list, create, edit and delete any user
 
 Everything the panel can do is also available as `BouncerServ` IRC commands
-(see [[IRC Service]]) — the panel and the IRC service operate on the exact
+(see [[sake]]) — the panel and the IRC service operate on the exact
 same underlying data, so changes made in one show up immediately in the
 other.
 

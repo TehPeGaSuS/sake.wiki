@@ -1,27 +1,42 @@
-# sakectl
+# sakectl(1)
 
-sakectl sends a `BouncerServ` command to a running sake instance. See
-[[IRC Service]] for the full command reference.
+Rendered from [`doc/sakectl.1.scd`](https://github.com/TehPeGaSuS/sake/blob/main/doc/sakectl.1.scd).
 
-sakectl requires a `listen unix+admin://` directive in the sake configuration
-file (see [[Configuration]]). sakectl needs to be run with write permissions
-on the sake admin socket.
-
-## Options
-
-**-h, -help**
-Show help message and quit.
-
-**-config** `<path>`
-Path to the config file. If unset, the default config file path is used,
-if any.
-
-## Authors
-
-sake is a fork of soju maintained by TehPeGaSuS. soju itself is maintained by
-Simon Ser <contact@emersion.fr> and other open-source contributors; for
-more information about upstream soju, see <https://soju.im>. For
-sake-specific changes and issues, see
-<https://github.com/TehPeGaSuS/sake>.
-
-See also: [[Command Line Reference]].
+<section class="Sh">
+<h1 class="Sh" id="NAME"><a class="permalink" href="#NAME">NAME</a></h1>
+<p class="Pp">sakectl - Manage a running instance of the sake IRC bouncer</p>
+</section>
+<section class="Sh">
+<h1 class="Sh" id="SYNOPSIS"><a class="permalink" href="#SYNOPSIS">SYNOPSIS</a></h1>
+<p class="Pp"><b>sakectl</b> [options...] &lt;command...&gt;</p>
+</section>
+<section class="Sh">
+<h1 class="Sh" id="DESCRIPTION"><a class="permalink" href="#DESCRIPTION">DESCRIPTION</a></h1>
+<p class="Pp">sakectl sends a <i>BouncerServ</i> command to a running sake
+    instance. See the <i>IRC SERVICE</i> section in <a href="sake"><b>sake</b>(1)</a> for more
+    information.</p>
+<p class="Pp">sakectl requires a <i>listen unix+admin://</i> directive in the
+    sake configuration file. sakectl needs to be run with write permissions on
+    the sake admin socket.</p>
+</section>
+<section class="Sh">
+<h1 class="Sh" id="OPTIONS"><a class="permalink" href="#OPTIONS">OPTIONS</a></h1>
+<p class="Pp"><b>-h, -help</b></p>
+<div class="Bd-indent">Show help message and quit.</div>
+<p class="Pp"><b>-config</b> &lt;path&gt;</p>
+<div class="Bd-indent">Path to the config file. If unset, the default config
+  file path is used, if any.</div>
+</section>
+<section class="Sh">
+<h1 class="Sh" id="AUTHORS"><a class="permalink" href="#AUTHORS">AUTHORS</a></h1>
+<p class="Pp">sake is a fork of soju maintained by TehPeGaSuS. soju itself is
+    maintained by Simon Ser &lt;contact@emersion.fr&gt; and other open-source
+    contributors; for more information about upstream soju, see
+    &lt;https://soju.im&gt;. For sake-specific changes and issues, see
+    &lt;https://github.com/TehPeGaSuS/sake&gt;.</p>
+</section>
+<section class="Sh">
+<h1 class="Sh" id="SEE_ALSO"><a class="permalink" href="#SEE_ALSO">SEE
+  ALSO</a></h1>
+<p class="Pp"><a href="sake"><b>sake</b>(1)</a></p>
+</section>
