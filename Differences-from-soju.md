@@ -26,6 +26,12 @@ sake adds:
 - Removed the `UNIQUE(user, addr, nick)` database constraint — allows
   connecting to the same address with the same nick under different network
   names (bouncer chaining).
+- **Bouncer-level per-network ignore list** (`ignore add/list/delete
+  [-network name] <mask>`) — messages from a matching `nick!user@host`
+  hostmask are still recorded in history, but never relayed live to any
+  connected client. Applies once at the bouncer regardless of how many
+  clients are attached, unlike a per-client ignore list which each client
+  would need to configure separately.
 - **Self-service web admin panel** (see [[Web Admin Panel]]), in the spirit
   of ZNC's webadmin module — a web UI for account/network/channel management
   that soju itself only exposes through the `BouncerServ` IRC service (see
