@@ -32,6 +32,9 @@ sake adds:
   connected client. Applies once at the bouncer regardless of how many
   clients are attached, unlike a per-client ignore list which each client
   would need to configure separately.
+- **Auto-away disabled by default** for new networks (`-auto-away` on
+  `network create`/`network update`) — soju defaults to marking you away when
+  all clients disconnect; sake leaves it off unless you opt in.
 - **Self-service web admin panel** (see [[Web Admin Panel]]), in the spirit
   of ZNC's webadmin module — a web UI for account/network/channel management
   that soju itself only exposes through the `BouncerServ` IRC service (see
