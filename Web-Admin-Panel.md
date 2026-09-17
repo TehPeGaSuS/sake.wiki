@@ -26,14 +26,17 @@ existing user's credentials (create one with `sakectl user create` first, see
 - `/admin/networks/{id}/channels/{id}` — add/edit/delete a channel: join key,
   detached state, and the relay-while-detached / reattach-on / auto-detach-on
   message filters plus auto-detach-after timeout
-- `/admin/account` — change your own nick, realname, password, and your
-  account-wide default SASL EXTERNAL certificate
+- `/admin/account` — change your own nick, realname, password, your
+  account-wide default SASL EXTERNAL certificate, and view/disconnect your
+  currently connected clients (live session list: client name, network,
+  nick, address, connected-for)
 - `/admin/users` — **admin-only**: list, create, edit and delete any user
 
 Everything the panel can do is also available as `BouncerServ` IRC commands
 (see [[sake]]) — the panel and the IRC service operate on the exact
 same underlying data, so changes made in one show up immediately in the
-other.
+other. The one exception is the live session list on `/admin/account`,
+which has no `BouncerServ` equivalent today.
 
 ## Security notes
 
